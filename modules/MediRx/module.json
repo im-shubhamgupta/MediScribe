@@ -1,0 +1,9 @@
+{
+    "name": "MediRx",
+    "alias": "medirx",
+    "description": "Core MediRx application module",
+    "priority": 0,
+    "providers": [
+        "Modules\\MediRx\\Providers\\MediRxServiceProvider"
+    ]
+}
